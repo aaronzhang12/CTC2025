@@ -1,0 +1,29 @@
+{
+  "AAA": {
+    "strategy": "mean_reversion_jump_fade",
+    "ma_span": 30,
+    "z_jump": 2.0,
+    "stretch_k": 1.0,
+    "exit_frac": 0.5,
+    "time_stop_bars": 30,
+    "order_size": 5,
+    "max_position": 300
+  },
+  "BBB": {
+    "strategy": "ema_trend_follow",
+    "fast": 10,
+    "slow": 60,
+    "diff_bps": 1.0,
+    "order_size": 5,
+    "max_position": 200
+  },
+  "risk": {
+    "global_pos_limit": 500,
+    "cooldown_s": 0.4
+  },
+  "meta": {
+    "source_csv": "prices.csv",
+    "aaa_cv_score": 0.11999999999999744,
+    "bbb_cv_score": -111.63999999999997
+  }
+}

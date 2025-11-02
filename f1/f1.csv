@@ -1,0 +1,101 @@
+race_number,driver_name,team,aggressiveness,defensive_ability,stamina,weather,track_condition,finishing_position,race_time_seconds,points_earned,dnf
+1,Driver_A_1,TurboToast Racing,0.85,0.65,0.70,Sunny,Dry,1,5423.12,25,False
+1,Driver_B_2,Boba Tea Gnarly Automotives,0.75,0.80,0.85,Sunny,Dry,2,5428.45,18,False
+1,Driver_C_3,Tapped In Team,0.80,0.75,0.80,Sunny,Dry,3,5431.89,15,False
+1,Driver_D_4,Red Velvet Racing,0.70,0.85,0.75,Sunny,Dry,4,5435.22,12,False
+1,Driver_E_5,Spanky's Fast Cars,0.78,0.72,0.68,Sunny,Dry,5,5438.91,10,False
+1,Driver_F_6,Lag's 200 Ping Power,0.60,0.70,0.90,Sunny,Dry,6,5442.34,8,False
+1,Driver_G_7,Crashout Formula One,0.90,0.60,0.65,Sunny,Dry,7,5445.78,6,False
+1,Driver_H_8,B2B SaaS Motorsport,0.88,0.68,0.62,Sunny,Dry,8,5449.23,4,False
+1,Driver_I_9,LDCMWEBLGTBWLS,0.72,0.78,0.73,Sunny,Dry,9,5453.67,2,False
+1,Driver_J_10,DNF Finishers,0.65,0.75,0.82,Sunny,Dry,10,5458.12,1,False
+1,Driver_K_11,TurboToast Racing,0.82,0.68,0.73,Sunny,Dry,11,5462.45,0,False
+1,Driver_L_12,Boba Tea Gnarly Automotives,0.76,0.82,0.84,Sunny,Dry,12,5467.89,0,False
+1,Driver_M_13,Tapped In Team,0.83,0.72,0.79,Sunny,Dry,13,5472.34,0,False
+1,Driver_N_14,Red Velvet Racing,0.68,0.88,0.76,Sunny,Dry,14,5476.78,0,False
+1,Driver_O_15,Spanky's Fast Cars,0.79,0.71,0.67,Sunny,Dry,15,5481.23,0,False
+1,Driver_P_16,Lag's 200 Ping Power,0.58,0.72,0.92,Sunny,Dry,16,5485.67,0,False
+1,Driver_Q_17,Crashout Formula One,0.92,0.58,0.63,Sunny,Dry,0,0.00,0,True
+1,Driver_R_18,B2B SaaS Motorsport,0.86,0.70,0.60,Sunny,Dry,17,5495.45,0,False
+1,Driver_S_19,LDCMWEBLGTBWLS,0.74,0.76,0.72,Sunny,Dry,18,5500.89,0,False
+1,Driver_T_20,DNF Finishers,0.67,0.73,0.80,Sunny,Dry,0,0.00,0,True
+2,Driver_A_1,TurboToast Racing,0.85,0.65,0.70,Rainy,Wet,3,5892.45,15,False
+2,Driver_B_2,Boba Tea Gnarly Automotives,0.75,0.80,0.85,Rainy,Wet,1,5878.23,25,False
+2,Driver_C_3,Tapped In Team,0.80,0.75,0.80,Rainy,Wet,0,0.00,0,True
+2,Driver_D_4,Red Velvet Racing,0.70,0.85,0.75,Rainy,Wet,2,5885.67,18,False
+2,Driver_E_5,Spanky's Fast Cars,0.78,0.72,0.68,Rainy,Wet,8,5915.34,4,False
+2,Driver_F_6,Lag's 200 Ping Power,0.60,0.70,0.90,Rainy,Wet,4,5898.91,12,False
+2,Driver_G_7,Crashout Formula One,0.90,0.60,0.65,Rainy,Wet,0,0.00,0,True
+2,Driver_H_8,B2B SaaS Motorsport,0.88,0.68,0.62,Rainy,Wet,5,5905.78,10,False
+2,Driver_I_9,LDCMWEBLGTBWLS,0.72,0.78,0.73,Rainy,Wet,6,5909.23,8,False
+2,Driver_J_10,DNF Finishers,0.65,0.75,0.82,Rainy,Wet,7,5912.67,6,False
+2,Driver_K_11,TurboToast Racing,0.82,0.68,0.73,Rainy,Wet,9,5919.12,2,False
+2,Driver_L_12,Boba Tea Gnarly Automotives,0.76,0.82,0.84,Rainy,Wet,10,5922.89,1,False
+2,Driver_M_13,Tapped In Team,0.83,0.72,0.79,Rainy,Wet,11,5928.34,0,False
+2,Driver_N_14,Red Velvet Racing,0.68,0.88,0.76,Rainy,Wet,12,5933.78,0,False
+2,Driver_O_15,Spanky's Fast Cars,0.79,0.71,0.67,Rainy,Wet,13,5939.23,0,False
+2,Driver_P_16,Lag's 200 Ping Power,0.58,0.72,0.92,Rainy,Wet,14,5944.67,0,False
+2,Driver_Q_17,Crashout Formula One,0.92,0.58,0.63,Rainy,Wet,15,5950.45,0,False
+2,Driver_R_18,B2B SaaS Motorsport,0.86,0.70,0.60,Rainy,Wet,16,5956.89,0,False
+2,Driver_S_19,LDCMWEBLGTBWLS,0.74,0.76,0.72,Rainy,Wet,17,5963.34,0,False
+2,Driver_T_20,DNF Finishers,0.67,0.73,0.80,Rainy,Wet,18,5969.78,0,False
+3,Driver_A_1,TurboToast Racing,0.85,0.65,0.70,Cloudy,Dry,2,5512.89,18,False
+3,Driver_B_2,Boba Tea Gnarly Automotives,0.75,0.80,0.85,Cloudy,Dry,4,5523.45,12,False
+3,Driver_C_3,Tapped In Team,0.80,0.75,0.80,Cloudy,Dry,1,5505.12,25,False
+3,Driver_D_4,Red Velvet Racing,0.70,0.85,0.75,Cloudy,Dry,3,5518.67,15,False
+3,Driver_E_5,Spanky's Fast Cars,0.78,0.72,0.68,Cloudy,Dry,6,5534.91,8,False
+3,Driver_F_6,Lag's 200 Ping Power,0.60,0.70,0.90,Cloudy,Dry,5,5529.34,10,False
+3,Driver_G_7,Crashout Formula One,0.90,0.60,0.65,Cloudy,Dry,9,5551.67,2,False
+3,Driver_H_8,B2B SaaS Motorsport,0.88,0.68,0.62,Cloudy,Dry,7,5540.78,6,False
+3,Driver_I_9,LDCMWEBLGTBWLS,0.72,0.78,0.73,Cloudy,Dry,8,5546.23,4,False
+3,Driver_J_10,DNF Finishers,0.65,0.75,0.82,Cloudy,Dry,10,5557.12,1,False
+3,Driver_K_11,TurboToast Racing,0.82,0.68,0.73,Cloudy,Dry,11,5562.45,0,False
+3,Driver_L_12,Boba Tea Gnarly Automotives,0.76,0.82,0.84,Cloudy,Dry,12,5567.89,0,False
+3,Driver_M_13,Tapped In Team,0.83,0.72,0.79,Cloudy,Dry,0,0.00,0,True
+3,Driver_N_14,Red Velvet Racing,0.68,0.88,0.76,Cloudy,Dry,13,5578.78,0,False
+3,Driver_O_15,Spanky's Fast Cars,0.79,0.71,0.67,Cloudy,Dry,14,5584.23,0,False
+3,Driver_P_16,Lag's 200 Ping Power,0.58,0.72,0.92,Cloudy,Dry,15,5589.67,0,False
+3,Driver_Q_17,Crashout Formula One,0.92,0.58,0.63,Cloudy,Dry,16,5595.45,0,False
+3,Driver_R_18,B2B SaaS Motorsport,0.86,0.70,0.60,Cloudy,Dry,17,5601.89,0,False
+3,Driver_S_19,LDCMWEBLGTBWLS,0.74,0.76,0.72,Cloudy,Dry,18,5608.34,0,False
+3,Driver_T_20,DNF Finishers,0.67,0.73,0.80,Cloudy,Dry,19,5614.78,0,False
+4,Driver_A_1,TurboToast Racing,0.85,0.65,0.70,Sunny,Dry,5,5445.91,10,False
+4,Driver_B_2,Boba Tea Gnarly Automotives,0.75,0.80,0.85,Sunny,Dry,3,5434.45,15,False
+4,Driver_C_3,Tapped In Team,0.80,0.75,0.80,Sunny,Dry,2,5428.12,18,False
+4,Driver_D_4,Red Velvet Racing,0.70,0.85,0.75,Sunny,Dry,1,5421.67,25,False
+4,Driver_E_5,Spanky's Fast Cars,0.78,0.72,0.68,Sunny,Dry,0,0.00,0,True
+4,Driver_F_6,Lag's 200 Ping Power,0.60,0.70,0.90,Sunny,Dry,4,5439.34,12,False
+4,Driver_G_7,Crashout Formula One,0.90,0.60,0.65,Sunny,Dry,7,5458.67,6,False
+4,Driver_H_8,B2B SaaS Motorsport,0.88,0.68,0.62,Sunny,Dry,6,5452.78,8,False
+4,Driver_I_9,LDCMWEBLGTBWLS,0.72,0.78,0.73,Sunny,Dry,8,5464.23,4,False
+4,Driver_J_10,DNF Finishers,0.65,0.75,0.82,Sunny,Dry,9,5470.12,2,False
+4,Driver_K_11,TurboToast Racing,0.82,0.68,0.73,Sunny,Dry,10,5476.45,1,False
+4,Driver_L_12,Boba Tea Gnarly Automotives,0.76,0.82,0.84,Sunny,Dry,11,5482.89,0,False
+4,Driver_M_13,Tapped In Team,0.83,0.72,0.79,Sunny,Dry,12,5489.34,0,False
+4,Driver_N_14,Red Velvet Racing,0.68,0.88,0.76,Sunny,Dry,13,5495.78,0,False
+4,Driver_O_15,Spanky's Fast Cars,0.79,0.71,0.67,Sunny,Dry,14,5502.23,0,False
+4,Driver_P_16,Lag's 200 Ping Power,0.58,0.72,0.92,Sunny,Dry,15,5508.67,0,False
+4,Driver_Q_17,Crashout Formula One,0.92,0.58,0.63,Sunny,Dry,0,0.00,0,True
+4,Driver_R_18,B2B SaaS Motorsport,0.86,0.70,0.60,Sunny,Dry,16,5521.45,0,False
+4,Driver_S_19,LDCMWEBLGTBWLS,0.74,0.76,0.72,Sunny,Dry,17,5528.89,0,False
+4,Driver_T_20,DNF Finishers,0.67,0.73,0.80,Sunny,Dry,18,5535.34,0,False
+5,Driver_A_1,TurboToast Racing,0.85,0.65,0.70,Overcast,Damp,1,5698.12,25,False
+5,Driver_B_2,Boba Tea Gnarly Automotives,0.75,0.80,0.85,Overcast,Damp,6,5728.45,8,False
+5,Driver_C_3,Tapped In Team,0.80,0.75,0.80,Overcast,Damp,4,5715.89,12,False
+5,Driver_D_4,Red Velvet Racing,0.70,0.85,0.75,Overcast,Damp,2,5705.22,18,False
+5,Driver_E_5,Spanky's Fast Cars,0.78,0.72,0.68,Overcast,Damp,8,5739.91,4,False
+5,Driver_F_6,Lag's 200 Ping Power,0.60,0.70,0.90,Overcast,Damp,3,5710.34,15,False
+5,Driver_G_7,Crashout Formula One,0.90,0.60,0.65,Overcast,Damp,10,5751.78,1,False
+5,Driver_H_8,B2B SaaS Motorsport,0.88,0.68,0.62,Overcast,Damp,5,5722.23,10,False
+5,Driver_I_9,LDCMWEBLGTBWLS,0.72,0.78,0.73,Overcast,Damp,7,5733.67,6,False
+5,Driver_J_10,DNF Finishers,0.65,0.75,0.82,Overcast,Damp,9,5745.12,2,False
+5,Driver_K_11,TurboToast Racing,0.82,0.68,0.73,Overcast,Damp,11,5757.45,0,False
+5,Driver_L_12,Boba Tea Gnarly Automotives,0.76,0.82,0.84,Overcast,Damp,12,5763.89,0,False
+5,Driver_M_13,Tapped In Team,0.83,0.72,0.79,Overcast,Damp,13,5770.34,0,False
+5,Driver_N_14,Red Velvet Racing,0.68,0.88,0.76,Overcast,Damp,14,5776.78,0,False
+5,Driver_O_15,Spanky's Fast Cars,0.79,0.71,0.67,Overcast,Damp,0,0.00,0,True
+5,Driver_P_16,Lag's 200 Ping Power,0.58,0.72,0.92,Overcast,Damp,15,5789.67,0,False
+5,Driver_Q_17,Crashout Formula One,0.92,0.58,0.63,Overcast,Damp,16,5796.45,0,False
+5,Driver_R_18,B2B SaaS Motorsport,0.86,0.70,0.60,Overcast,Damp,17,5803.89,0,False
+5,Driver_S_19,LDCMWEBLGTBWLS,0.74,0.76,0.72,Overcast,Damp,18,5811.34,0,False
+5,Driver_T_20,DNF Finishers,0.67,0.73,0.80,Overcast,Damp,19,5818.78,0,False
